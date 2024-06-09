@@ -3,9 +3,7 @@ _(**Tech stack:** NodeJS with typescript and AWS dynamoDB for data persistence.)
 
 The system facilitates customer and restaurant owner registration, login, adding and removing menu items by the restaurant owner, listing menu items, adding and removing items in the customer's cart, placing orders from cart items, and viewing order history.
 
-To facilitate those features, DynamoDB vertical partitioning data modeling is used to support multi-entity management (User, MenuItem, OrderInfo, CartItem, etc.) in a single DynamoDB table called "foodhub." The system also utilizes a couple of Global Secondary Indexes (GSI) to access orders by customerId and retrieve all menu items from each restaurant.
-
-To facilitate those features, DynamoDB [vertical partitioning data modeling](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling-blocks.html#data-modeling-blocks-vertical-partitioning)  is used to support multi-entity management (User, MenuItem, OrderInfo, CartItem, etc.) in a single DynamoDB table called "FoodHub." The system also utilizes a couple of Indexes(GSI) to access orders by customerId and retrieve all menu items from each restaurant.
+To facilitate those features, DynamoDB [vertical partitioning data modeling](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling-blocks.html#data-modeling-blocks-vertical-partitioning) is used to support multi-entity management (User, MenuItem, OrderInfo, CartItem, etc.) in a single DynamoDB table called "foodhub." The system also utilizes a couple of Global Secondary Indexes (GSI) to access orders by customerId and retrieve all menu items from each restaurant.
 
 ![foodhub table](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/table/fh-table.png)
 
