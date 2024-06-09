@@ -8,7 +8,7 @@ To facilitate those features, dynamoDB [vertical partitioning data modeling](htt
 
 ![foodhub table](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/table/fh-table.png)
 
-### Short source code walkthrough
+### Quick source code walkthrough
 
 Business use cases are separated into the [components](https://github.com/dineshbalaji/foodhub/tree/main/src/components) folder, while shared functionality is placed in the [lib](https://github.com/dineshbalaji/foodhub/tree/main/src/lib) folder. Each components has below entires 
 
@@ -21,6 +21,13 @@ Business use cases are separated into the [components](https://github.com/dinesh
 * **Route class file**  - manage express route handlers.
 
 * **Modal class file**  - manage required types and models.
+
+### Lib folder
+
+* **[JWT Auth Token file](https://github.com/dineshbalaji/foodhub/blob/main/src/lib/jwt-auth-token.ts)** - to create JWT token and express middleware method to guard routes and attach userName and sessionId in each request
+* **[FoodHubCommand class](https://github.com/dineshbalaji/foodhub/blob/main/src/lib/foodhub-command.ts)** - The abstract base class for command classes manages the table's hashKey, rangeKey, and entities.
+* **[FoodHubCommand class](https://github.com/dineshbalaji/foodhub/blob/main/src/lib/foodhub-command.ts)** - The abstract base class for command classes manages the table's hashKey, rangeKey, and entities.
+
    
 
  
