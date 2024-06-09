@@ -45,6 +45,13 @@ Business use cases are separated into the [components](https://github.com/dinesh
 **User Session** - user session management with time to live(TTL)
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/UserSession.png)
  
+## API request/response
+**Restaurant owner registration_** - _Todo: register with restaurant id_
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/registerOwner.png)
+**Restaurant owner logged in and a JWT token will be generated**
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/restLogin.png)
+**Add menu item by owner token** - _Todo: restId from the token needs to be used to add menu items_
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/addMenu.png)
 
 
 
