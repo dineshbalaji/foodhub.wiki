@@ -25,7 +25,6 @@ Business use cases are separated into the [components](https://github.com/dinesh
 
 * **[JWT Auth Token file](https://github.com/dineshbalaji/foodhub/blob/main/src/lib/jwt-auth-token.ts)** - to create JWT token and express middleware method to guard routes and attach userName and sessionId in each request
 * **[FoodHubCommand class](https://github.com/dineshbalaji/foodhub/blob/main/src/lib/foodhub-command.ts)** - The abstract base class for command classes manages the table's hashKey, rangeKey, and entities.
-* **[FoodHubCommand class](https://github.com/dineshbalaji/foodhub/blob/main/src/lib/foodhub-command.ts)** - The abstract base class for command classes manages the table's hashKey, rangeKey, and entities.
 
 ## Data model
 **UserInfo** - data is inserted during registration and `type:1 - customer and type:2 - restaurant owner`
