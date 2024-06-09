@@ -35,9 +35,11 @@ Business use cases are separated into the [components](https://github.com/dinesh
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/MenuItem.png)
 **Cart items** - `PK - user#{userId}, SK - cart#{menuItemId}`
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/CartItem.png)
-**Order Info** - Order related basic information - orderBy which customer(userId), status `PK - order#{orderId}, SK - Info` 
+**Order Info** - Order-related basic information includes the customer who placed the order (userId) and the order status 
+`PK - order#{orderId}, SK - Info`
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/orderInfo.png)
-**Order Item** - orderId mapped with menuId and menu detail during order placement. `PK - order#{orderId}, SK - {menuId}` 
+**Order Item** - During order placement, the orderId is mapped with the menuId and menu details 
+`PK - order#{orderId}, SK - {menuId}` 
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/orderItem.png)
 **User Session** - user session management with time to live(TTL)
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/UserSession.png)
