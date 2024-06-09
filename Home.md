@@ -29,10 +29,21 @@ Business use cases are separated into the [components](https://github.com/dinesh
 * **[FoodHubCommand class](https://github.com/dineshbalaji/foodhub/blob/main/src/lib/foodhub-command.ts)** - The abstract base class for command classes manages the table's hashKey, rangeKey, and entities.
 
 ## Data model
-**UserInfo** - data get inserted while doing registration and `type:1 - customer and type:2 - restaurant owner`
+**UserInfo** - data is inserted during registration and `type:1 - customer and type:2 - restaurant owner`
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/UserInfo.png)
-** Menu items **
+**Menu items** - data is inserted by the restaurant owner `PK - rest#{restaurantId}, SK - menu#{menuId}#{restaurantId}`
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/MenuItem.png)
+**Cart items** - `PK - user#{userId}, SK - cart#{menuItemId}`
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/CartItem.png)
+**Order Info** - Order related basic information - orderBy which customer(userId), status `PK - order#{orderId}, SK - Info` 
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/orderInfo.png)
+**Order Item** - orderId mapped with menuId and menu detail during order placement. `PK - order#{orderId}, SK - {menuId}` 
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/orderItem.png)
+**User Session** - user session management with time to live(TTL)
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/entity/UserSession.png)
+ 
+
+
 
 
    
