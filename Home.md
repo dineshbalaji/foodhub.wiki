@@ -55,7 +55,7 @@ Business use cases are separated into the [components](https://github.com/dinesh
 **List menu item** - _across all restaurant_
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/menuAll.png)
 **Add menu item to user cart**
-
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/addToCart.png)
 **List cart items**
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/cartList.png)
 **Place order from cart item**
