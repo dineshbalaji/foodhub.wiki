@@ -48,6 +48,22 @@ Business use cases are separated into the [components](https://github.com/dinesh
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/restLogin.png)
 **Add menu item by owner token** - _Todo: restId from the token needs to be used to add menu items_
 ![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/addMenu.png)
+**Customer registration** 
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/registerCustomer.png)
+**Customer owner logged in** - a JWT token(& user session) will be generated
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/customerLogin.png)
+**List menu item** - _across all restaurant_
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/menuAll.png)
+**Add menu item to user cart**
+
+**List cart items**
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/cartList.png)
+**Place order from cart item**
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/orderplacement.png)
+**Order history**
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/orderhistory.png)
+**list cart items** -empty cart after placed orders
+![](https://github.com/dineshbalaji/foodhub/blob/main/docs/img/api_test_screenshorts/emptyCartList.png)
 
 
 
